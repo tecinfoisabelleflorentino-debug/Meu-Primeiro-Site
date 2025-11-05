@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Saúde e Bem-Estar</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+
+<body>
+  <header class="capa">
+    <img class="foto" src="img/aulahtml2.webp" alt="Imagem ilustrativa sobre saúde e bem-estar" loading="lazy">
+  </header>
+
+  <main>
+    <section class="titulo">
+      <h1>Saúde e Bem-Estar</h1>
+    </section>
+
+    <section class="objetivo">
+      <h2>Objetivo</h2>
+      <div class="objetivo-conteudo">
+        <p>
+          Manter a paz e a segurança internacionais, desenvolver relações amistosas entre as nações, promover a cooperação internacional para resolver problemas e incentivar o respeito pelos direitos humanos.
+        </p>
+        <img src="img/img.2.jpg" alt="Cuidados de saúde materna" loading="lazy">
+      </div>
+    </section>
+
+    <section class="ODS 3">
+      <h2>ODS 3</h2>
+      <p>
+        A ODS 3 – <strong>Saúde e Bem-Estar</strong> faz parte dos Objetivos de Desenvolvimento Sustentável da ONU e busca assegurar uma vida saudável e promover o bem-estar para todos, em todas as idades. Ela envolve ações para reduzir a mortalidade infantil e materna, combater doenças como AIDS, tuberculose, malária e outras, além de promover a saúde mental, reduzir o uso de substâncias nocivas e garantir sistemas de saúde mais fortes e acessíveis. O principal objetivo é garantir que todas as pessoas possam viver com qualidade de vida, segurança e igualdade no acesso à saúde.
+      </p>
+    </section>
+
+    <section class="video">
+      <h2>Vídeo Explicativo</h2>
+      <div class="video-container">
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/gYx1fCOUpAw?si=jJZRcisZp6rzzcMc" title="Vídeo sobre ODS 3" frameborder="0" allowfullscreen aria-label="Vídeo explicativo sobre ODS 3"></iframe>
+      </div>
+    </section>
+
+    <section class="metas-ods3">
+      <h2>Metas da ODS 3</h2>
+      <ol>
+        <li>Reduzir a mortalidade materna para menos de 70 mortes por 100.000 nascidos vivos até 2030.</li>
+        <li>Reduzir mortes e ferimentos causados por acidentes de trânsito.</li>
+        <li>Garantir acesso universal à saúde sexual e reprodutiva, incluindo planejamento familiar, informação e educação.</li>
+        <li>Promover a saúde mental e o bem-estar como parte integral da saúde pública.</li>
+      </ol>
+    </section>
+
+    <section class="links-uteis">
+      <h2>Mais Sobre Saúde e Bem-Estar</h2>
+      <ul>
+        <li><a href="https://drauziovarella.uol.com.br/" target="_blank" rel="noopener noreferrer">Portal Drauzio</a></li>
+        <li><a href="https://www.ufmg.br/sustentabilidade/ufmg-nos-ods/saude-e-bem-estar/" target="_blank" rel="noopener noreferrer">Sustentabilidade UFMG</a></li>
+        <li><a href="https://www.gov.br/saude/pt-br" target="_blank" rel="noopener noreferrer">Ministério da Saúde</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 - Desenvolvido por Isabelle Florentino</p>
+  </footer>
+</body>
+</html>
